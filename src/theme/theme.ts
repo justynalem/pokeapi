@@ -1,4 +1,5 @@
 import { createTheme, THEME_ID } from "@mui/material/styles";
+import { uiColors } from './colors';
 
 export const theme = {
   [THEME_ID]: createTheme({
@@ -6,7 +7,7 @@ export const theme = {
       MuiCssBaseline: {
         styleOverrides: {
           body: {
-            backgroundColor: '#121212',
+            backgroundColor: uiColors.backgroundColor,
           },
         },
       },
